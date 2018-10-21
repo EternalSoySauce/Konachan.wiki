@@ -1,1 +1,2 @@
-Welcome to the Konachan wiki!
+## 目录：
+[SauceNAO](https://github.com/EternalSoySauce/Konachan/wiki/SauceNAO)
